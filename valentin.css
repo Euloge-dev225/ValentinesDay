@@ -1,0 +1,169 @@
+.valentin{
+    display: none;
+}
+.formulaire{
+    display: block;
+}
+/* Style général de toutes les popups */
+.swal2-popup {
+  width: 350px !important;
+  background-color: #ffe6e6 !important;
+  padding: 1rem !important;
+  border-radius: 10px !important;
+  font-family: Arial, sans-serif;
+}
+
+/* Texte et titre */
+.swal2-title, .swal2-html-container {
+  color: #000000 !important;
+  font-style: inherit !important;
+  font-weight: bold !important;
+}
+
+/* Bouton OK */
+.swal2-confirm {
+  background-color: #ff4d4d !important;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 5px !important;
+}
+/* Force SweetAlert à être au-dessus de tout */
+.swal2-container {
+    z-index: 999999 !important;
+}
+/* Style personnalisé pour le popup */
+.swal-custom-popup {
+    background: linear-gradient(135deg, #ffe6f0 0%, #ffc0e0 100%) !important;
+    border: 3px solid #ff69b4 !important;
+}
+
+/* Cacher l'icône par défaut de SweetAlert */
+.swal-custom-popup .swal2-icon {
+    display: none !important;
+}
+/* Corps de page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #ffe6f0, #ff1a4d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Formulaire */
+.formulaire {
+    background-color: #fff0f5;
+    padding: 2rem 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.3);
+    text-align: center;
+    width: 320px;
+    transition: all 0.3s ease-in-out;
+}
+
+.formulaire .content p {
+    font-size: 1.1rem;
+    color: #d6336c;
+    margin-bottom: 1rem;
+}
+
+.formulaire .identifiant input {
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: 2px solid #ff4d6d;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.formulaire .identifiant input:focus {
+    border-color: #ff1a4d;
+    box-shadow: 0 0 8px rgba(255, 0, 85, 0.5);
+}
+
+.formulaire button {
+    margin-top: 1rem;
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulaire button:hover {
+    background-color: #ff1a4d;
+    transform: scale(1.05);
+}
+
+/* Popup Valentin */
+#valentin {
+    display: none; /* caché par défaut */
+    background-color: #ffe6f0;
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(255, 105, 180, 0.4);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.6s ease-in-out;
+   
+}
+
+#valentin .content p {
+    font-size: 1.2rem;
+    color: #d6336c;
+    margin-bottom: 1.5rem;
+}
+
+#valentin-name {
+    font-weight: bold;
+    color: #ff1a4d;
+}
+
+/* Boutons Oui / Non */
+#valentin .buttons {
+     
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    min-height: 50px; /* Force une hauteur minimale */
+  
+}
+
+#valentin .buttons button {
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#valentin .buttons button:hover {
+    background-color: #ff1a4d;
+    transform: scale(1.05);
+}
+
+/* Animation douce pour apparition */
+@keyframes fadeIn {
+    0% {opacity: 0; transform: translateY(-20px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
+#no {
+    
+    z-index: 9999;
+    transition: all 0.15s ease;
+}
+#yes {
+    /* Pas de transform-origin car on utilise width/height au lieu de scale */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
